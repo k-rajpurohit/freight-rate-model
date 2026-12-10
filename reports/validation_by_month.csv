@@ -1,0 +1,10 @@
+model,6,7,8,9,10
+A lane only,6.01,2.67,1.7,1.87,1.7
+B lane + market_index (load + daily),3.06,1.8,3.0,6.02,3.7
+C lane + time,2.21,2.57,1.47,1.41,1.73
+D lane + time + market_index  [chosen],2.12,1.67,1.35,1.42,1.79
+E lane + time + market_index (load + daily),2.19,1.6,1.39,1.45,1.83
+F = D + quote_signal,3.27,1.44,4.4,1.56,2.1
+"G = D, L1 (absolute) loss",2.21,1.68,1.4,1.48,1.93
+"H = D, corrupted labels kept",3.85,3.11,3.35,2.92,2.94
+baseline: median $/mile by equipment x distance band,6.32,4.24,3.98,3.88,3.91

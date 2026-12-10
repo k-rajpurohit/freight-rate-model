@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+# Spotter's assessment data is not redistributed
+data/*.csv
+models/

@@ -1,0 +1,10 @@
+model,MAE_all,MAE_clean,MAPE_clean,MedAPE_clean
+D lane + time + market_index  [chosen],95.43,39.67,1.67,1.44
+E lane + time + market_index (load + daily),95.95,40.2,1.69,1.46
+"G = D, L1 (absolute) loss",97.03,41.28,1.74,1.5
+C lane + time,100.4,44.75,1.88,1.59
+F = D + quote_signal,115.08,59.74,2.55,2.17
+A lane only,123.72,68.27,2.79,2.56
+"H = D, corrupted labels kept",132.17,76.91,3.23,2.59
+B lane + market_index (load + daily),139.74,84.58,3.52,3.35
+baseline: median $/mile by equipment x distance band,155.66,100.61,4.47,3.95
